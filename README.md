@@ -77,25 +77,7 @@ AI-powered productivity platform built using Flutter and Generative AI.
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ratneshsingh955&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratneshsingh955&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ratneshsingh955&theme=tokyonight"/>
-
-</p>
 
 ---
 
@@ -111,7 +93,7 @@ AI-powered productivity platform built using Flutter and Generative AI.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://ratneshsingh955.github.io">
+<a href="https://ratneshsingh955.github.io/ratnesh-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
